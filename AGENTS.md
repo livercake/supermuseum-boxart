@@ -14,4 +14,5 @@ Both MCP servers are connected via the OpenChamber harness — prefer them over 
 
 - Add: convert to WebP (sharp), `cp` into `boxart/{platform}/`, `git add` + commit + `git push origin main`, redeploy Pages via MCP (fallback CLI above). Verify live bytes with `?cb=$RANDOM` (max-age caching reads like a failed deploy).
 - Remove: `git rm boxart/{platform}/SERIAL*.webp`, commit, push, redeploy. Old URL 404s after deploy lands.
+- Developer clearlogos live in `boxart/developers/{slug}.webp` (platform-independent, trimmed transparent WebP, max 600px). `boxart/developers/manifest.json` maps exact library `developer` strings (aliases) to slugs and records each source URL; the SuperMuseum arcade spine generator (`scripts/arcade-spines.py` in the app repo) resolves aliases through it and composites logos onto `boxart/arcade/{serial}_spine.webp`.
 - Never push without the user's say-so — stage and ask unless pre-authorized.

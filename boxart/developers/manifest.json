@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "logos": {
+    "aicom": {
+      "aliases": [
+        "Aicom",
+        "Yumekobo",
+        "Sammy / Aicom"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Aicom_logo.png",
+      "note": "Aicom mark; also used as alias for Yumekobo (renamed successor) and Sammy / Aicom combo"
+    },
+    "atari-games": {
+      "aliases": [
+        "Atari Games"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Atari_Games_Logo.svg"
+    },
+    "banpresto": {
+      "aliases": [
+        "Banpresto",
+        "Banpresto / NMK"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Banprestologo.png"
+    },
+    "capcom": {
+      "aliases": [
+        "Capcom",
+        "Capcom USA / Capcom Digital Studios"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Capcom_logo.svg"
+    },
+    "cave": {
+      "aliases": [
+        "Cave",
+        "CAVE",
+        "Cave / Victor Interactive"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:CAVE_logo.svg"
+    },
+    "data-east": {
+      "aliases": [
+        "Data East"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Data_East_Logo_clean.svg"
+    },
+    "eighting": {
+      "aliases": [
+        "Raizing",
+        "Raizing / Eighting",
+        "Eighting"
+      ],
+      "source": "https://en.wikipedia.org/wiki/File:Eighting_logo.svg"
+    },
+    "elite-systems": {
+      "aliases": [
+        "Elite Systems"
+      ],
+      "source": "https://www.elite-systems.co.uk/"
+    },
+    "igs": {
+      "aliases": [
+        "IGS"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:International_Games_System_logo_20110506.png"
+    },
+    "irem": {
+      "aliases": [
+        "Irem",
+        "Nanao / Irem"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Irem_Corporation_logo.svg"
+    },
+    "jaleco": {
+      "aliases": [
+        "Jaleco"
+      ],
+      "source": "staging/boxart/jaleco-logo.svg (curator-supplied)"
+    },
+    "kaneko": {
+      "aliases": [
+        "Kaneko"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Kaneko_logo.svg"
+    },
+    "konami": {
+      "aliases": [
+        "Konami"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Konami_4th_logo_1.svg"
+    },
+    "midway": {
+      "aliases": [
+        "Midway",
+        "Midway Studios San Diego"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Midway_Games_logo.svg"
+    },
+    "namco": {
+      "aliases": [
+        "Namco"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Namco_logo.svg"
+    },
+    "nintendo": {
+      "aliases": [
+        "Nintendo"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo.svg"
+    },
+    "nmk": {
+      "aliases": [
+        "NMK"
+      ],
+      "source": "https://gdri.smspower.org/wiki/index.php/NMK"
+    },
+    "noise-factory": {
+      "aliases": [
+        "Noise Factory",
+        "Mega / Noise Factory"
+      ],
+      "source": "https://gdri.smspower.org/wiki/index.php/Noise_Factory"
+    },
+    "psikyo": {
+      "aliases": [
+        "Psikyo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/File:Psikyo-logo.png"
+    },
+    "rare": {
+      "aliases": [
+        "Rare"
+      ],
+      "source": "https://en.wikipedia.org/wiki/File:Rare_logo_2015.svg"
+    },
+    "saurus": {
+      "aliases": [
+        "Saurus"
+      ],
+      "source": "https://gdri.smspower.org/wiki/index.php/Saurus"
+    },
+    "sega": {
+      "aliases": [
+        "Sega",
+        "SEGA"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:SEGA_logo.svg"
+    },
+    "sega-am2": {
+      "aliases": [
+        "Sega AM2"
+      ],
+      "source": "https://segaretro.org/File:Am2_palmtree.svg"
+    },
+    "sega-am3": {
+      "aliases": [
+        "Sega AM3"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Hitmaker_Logo.svg",
+      "note": "Official Hitmaker mark (Sega AM3 identity from 2000; no separate AM3 wordmark existed)"
+    },
+    "seibu-kaihatsu": {
+      "aliases": [
+        "Seibu Kaihatsu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/File:Seibu_Kaihatsu_logo.png"
+    },
+    "snk": {
+      "aliases": [
+        "SNK",
+        "Nazca / SNK",
+        "SNK Playmore / Noise Factory"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:SNK_logo.svg"
+    },
+    "success": {
+      "aliases": [
+        "Success"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Success_(company)_logo.svg"
+    },
+    "sunsoft": {
+      "aliases": [
+        "Sunsoft"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:SunCorpLogo.png"
+    },
+    "tad-corporation": {
+      "aliases": [
+        "TAD Corporation"
+      ],
+      "source": "https://gdri.smspower.org/wiki/index.php/TAD"
+    },
+    "taito": {
+      "aliases": [
+        "Taito"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Taito_logo.svg"
+    },
+    "takumi": {
+      "aliases": [
+        "Takumi"
+      ],
+      "source": "https://shmups.wiki/library/Takumi"
+    },
+    "technos-japan": {
+      "aliases": [
+        "Technos",
+        "Technos Japan",
+        "Technōs Japan"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Techn%C5%8Ds_Japan_Logo.png"
+    },
+    "toaplan": {
+      "aliases": [
+        "Toaplan"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Toaplan_logo.svg"
+    },
+    "treasure": {
+      "aliases": [
+        "Treasure"
+      ],
+      "source": "https://en.wikipedia.org/wiki/File:TreasureCoLogo.png"
+    },
+    "video-system": {
+      "aliases": [
+        "Video System"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Video_System_logo.png"
+    },
+    "visco": {
+      "aliases": [
+        "Visco"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Visco_logo.png"
+    },
+    "williams": {
+      "aliases": [
+        "Williams"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Williams_Electronics_logo.svg"
+    }
+  }
+}
